@@ -1,0 +1,4 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/DefaultBuild/RL78_F24_Xmodem_Transfer.hex -text
+/docs/PROJECT_GUIDE.pdf -text
