@@ -124,3 +124,10 @@ Retain the `custom_func.c` callbacks and the selected startup adapter after code
 ## Standalone verification
 
 - After programming, leave debug mode and disconnect E2 Lite for standalone checks.
+
+## Role and startup flow
+
+- Role: Transfer.
+- [F24 / Xmodem Boot/App flow and platform differences](https://released.github.io/slide_boot_loader_for_RL78/architecture.html#boot-flow-f24-xmodem).
+- Transfer uses its own programmer HEX and has no Flash-update path.
+- Boot and App must retain matching image and IRQ contracts.

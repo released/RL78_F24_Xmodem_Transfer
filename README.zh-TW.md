@@ -129,3 +129,10 @@ ISR 不執行封包解析、Flash 操作或格式化 Log。
 ## Standalone 驗證
 
 - 燒錄後離開 debug mode，移除 E2 Lite，再進行 standalone 檢查。
+
+## 角色與啟動流程
+
+- 角色：Transfer。
+- [F24／Xmodem Boot／App 流程與平台差異](https://released.github.io/slide_boot_loader_for_RL78/architecture.html#boot-flow-f24-xmodem)。
+- Transfer 使用自己的 programmer HEX，不進入 Flash 更新路徑。
+- Boot 與 App 維持配對的映像及 IRQ 契約。
